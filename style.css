@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Microsoft YaHei", sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  padding: 30px 15px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* 顶部标题 */
+.title-box {
+  text-align: center;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #333;
+  padding-bottom: 15px;
+}
+
+.title-box h1 {
+  font-size: 30px;
+  color: #222;
+  margin-bottom: 5px;
+}
+
+.title-box p {
+  font-size: 14px;
+  color: #666;
+}
+
+/* 蓝色小标题栏 */
+.section-title {
+  background: #4a89dc;
+  color: #fff;
+  padding: 6px 12px;
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  border-radius: 4px 4px 0 0;
+}
+
+/* 基本信息 + 照片 外层容器 */
+.base-info-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* 基本信息网格布局 */
+.base-info-grid {
+  flex: 1;
+  min-width: 220px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 20px;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #333;
+}
+
+.info-item span {
+  font-weight: bold;
+  display: inline-block;
+  min-width: 90px;
+}
+
+/* 照片样式 */
+.photo {
+  width: 130px;
+  height: 160px;
+  border: 1px solid #ddd;
+  flex-shrink: 0;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 模块通用样式 */
+.section {
+  margin-bottom: 25px;
+}
+
+.content {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #333;
+}
+
+/* 黑点列表 */
+.dot-list {
+  padding-left: 20px;
+  list-style-type: disc;
+}
+
+.dot-list li {
+  margin-bottom: 10px;
+}
+
+.dot-list a {
+  color: #0066cc;
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.dot-list a:hover {
+  text-decoration: underline;
+}
+
+/* 手机适配 */
+@media (max-width: 768px) {
+  .base-info-wrapper {
+    flex-direction: column;
+  }
+  .base-info-grid {
+    grid-template-columns: 1fr;
+  }
+  .photo {
+    margin: 0 auto;
+  }
+}
